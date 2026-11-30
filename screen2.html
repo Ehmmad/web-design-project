@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enter Your Information — UniNest</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003629',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B4D3E',
+        'light-on-primary-container': '#8ABDA9',
+        'light-secondary': '#9D4413',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD8D58',
+        'light-on-secondary-container': '#702900',
+        'light-tertiary': '#4C221C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#673831',
+        'light-on-tertiary-container': '#E4A399',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4FBF4',
+        'light-on-background': '#161D19',
+        'light-surface': '#F4FBF4',
+        'light-surface-dim': '#D5DCD5',
+        'light-surface-bright': '#F4FBF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF5EF',
+        'light-surface-container': '#E9F0E9',
+        'light-surface-container-high': '#E3EAE3',
+        'light-surface-container-highest': '#DDE4DE',
+        'light-on-surface': '#161D19',
+        'light-surface-variant': '#DCE5DF',
+        'light-on-surface-variant': '#404945',
+        'light-outline': '#707974',
+        'light-outline-variant': '#C0C9C3',
+        'light-inverse-surface': '#2B322E',
+        'light-inverse-on-surface': '#ECF2EC',
+        'light-inverse-primary': '#9ED1BD',
+        'light-success': '#006D30',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#95F8A7',
+        'light-on-success-container': '#00210A',
+        'light-warning': '#9B4500',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDBCA',
+        'light-on-warning-container': '#331200',
+        'dark-primary': '#9ED1BD',
+        'dark-on-primary': '#00382A',
+        'dark-primary-container': '#1B4D3E',
+        'dark-on-primary-container': '#8ABDA9',
+        'dark-secondary': '#FFB595',
+        'dark-on-secondary': '#571E00',
+        'dark-secondary-container': '#873401',
+        'dark-on-secondary-container': '#FFAB85',
+        'dark-tertiary': '#FAB6AC',
+        'dark-on-tertiary': '#4E241E',
+        'dark-tertiary-container': '#673831',
+        'dark-on-tertiary-container': '#E4A399',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1511',
+        'dark-on-background': '#DDE4DE',
+        'dark-surface': '#0E1511',
+        'dark-surface-dim': '#0E1511',
+        'dark-surface-bright': '#343B36',
+        'dark-surface-container-lowest': '#09100C',
+        'dark-surface-container-low': '#161D19',
+        'dark-surface-container': '#1A211D',
+        'dark-surface-container-high': '#252B27',
+        'dark-surface-container-highest': '#303632',
+        'dark-on-surface': '#DDE4DE',
+        'dark-surface-variant': '#404945',
+        'dark-on-surface-variant': '#C0C9C3',
+        'dark-outline': '#8A938E',
+        'dark-outline-variant': '#404945',
+        'dark-inverse-surface': '#DDE4DE',
+        'dark-inverse-on-surface': '#2B322E',
+        'dark-inverse-primary': '#376757',
+        'dark-success': '#79DB8D',
+        'dark-on-success': '#003916',
+        'dark-success-container': '#005323',
+        'dark-on-success-container': '#95F8A7',
+        'dark-warning': '#FFB68E',
+        'dark-on-warning': '#532200',
+        'dark-warning-container': '#763300',
+        'dark-on-warning-container': '#FFDBCA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Task Flow Header -->
+    <header class="w-full border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <a href="screen1.html" aria-label="Back to sign in" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">apartment</span>
+            </span>
+            <span class="font-headline text-title-lg text-light-on-surface">UniNest</span>
+          </div>
+        </div>
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-success-container text-light-on-success-container">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Free Student Housing</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Centered Task Flow Card (2nd Screen from sketch) -->
+    <main class="flex-1 max-w-[1200px] w-full mx-auto px-gutter-md md:px-page-margin py-8 md:py-section flex items-center justify-center">
+      <div class="w-full max-w-[540px] bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col gap-6">
+        <!-- Step Progress -->
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Step 2 of 4 · Student profile</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">50%</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+            <div class="w-1/2 h-full rounded-full bg-light-primary"></div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <h1 class="font-headline text-headline-lg text-light-on-surface">Enter your information</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            We use your details to match you with eligible dormitories and confirm your bed reservation.
+          </p>
+        </div>
+
+        <form id="student-info-form" class="flex flex-col gap-5" novalidate>
+          <!-- Name Field -->
+          <!-- COMPONENT: input-field-text -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Full name</span>
+            <input id="full-name" name="fullName" type="text" required placeholder="e.g., Daniel Kim" aria-describedby="name-hint" class="w-full px-4 py-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md transition-colors duration-state-change focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            <span id="name-hint" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">As shown on your university student ID card</span>
+          </label>
+
+          <!-- Gender Selection (Branches to 3a Male or 3b Female) -->
+          <fieldset class="flex flex-col gap-2">
+            <legend class="font-label text-label-md text-light-on-surface mb-1">Gender (determines eligible dorm wing)</legend>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="gender" value="male" class="peer sr-only" checked>
+                <div class="p-4 rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex items-center gap-3 transition-colors duration-state-change peer-checked:border-light-primary peer-checked:bg-light-surface-container-low">
+                  <span class="w-10 h-10 rounded-md bg-light-surface-container flex items-center justify-center text-light-primary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">male</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface">Male</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant">Male dormitories</span>
+                  </div>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="gender" value="female" class="peer sr-only">
+                <div class="p-4 rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex items-center gap-3 transition-colors duration-state-change peer-checked:border-light-primary peer-checked:bg-light-surface-container-low">
+                  <span class="w-10 h-10 rounded-md bg-light-surface-container flex items-center justify-center text-light-primary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">female</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface">Female</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant">Female dormitories</span>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Phone Number Field -->
+          <label data-component-id="input-field-phone" data-component-type="input-field" data-component-variant="tel" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Phone number</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">call</span>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" required placeholder="(555) 234-5678" aria-describedby="phone-hint" class="w-full pl-11 pr-4 py-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md transition-colors duration-state-change focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </div>
+            <span id="phone-hint" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Used for move-in key pickup SMS alerts</span>
+          </label>
+
+          <p id="info-error" role="alert" class="hidden font-label text-label-md text-light-error"></p>
+
+          <!-- Done Button -->
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:opacity-90">
+            <span data-design-text-token="label-lg">Done — Browse eligible dorms</span>
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+          </button>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('student-info-form');
+      var errorEl = document.getElementById('info-error');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('full-name').value.trim();
+        var phone = document.getElementById('phone').value.trim();
+        var genderInput = document.querySelector('input[name="gender"]:checked');
+        var gender = genderInput ? genderInput.value : 'male';
+
+        if (!name || !phone) {
+          errorEl.textContent = 'Please enter your full name and phone number before continuing.';
+          errorEl.classList.remove('hidden');
+          return;
+        }
+        errorEl.classList.add('hidden');
+        try {
+          sessionStorage.setItem('uninest_name', name);
+          sessionStorage.setItem('uninest_phone', phone);
+          sessionStorage.setItem('uninest_gender', gender);
+        } catch (err) {}
+
+        if (gender === 'female') {
+          window.location.href = 'screen3_female.html';
+        } else {
+          window.location.href = 'screen3_male.html';
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

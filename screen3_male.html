@@ -1,0 +1,444 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dorms for Male — UniNest</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003629',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B4D3E',
+        'light-on-primary-container': '#8ABDA9',
+        'light-secondary': '#9D4413',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD8D58',
+        'light-on-secondary-container': '#702900',
+        'light-tertiary': '#4C221C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#673831',
+        'light-on-tertiary-container': '#E4A399',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4FBF4',
+        'light-on-background': '#161D19',
+        'light-surface': '#F4FBF4',
+        'light-surface-dim': '#D5DCD5',
+        'light-surface-bright': '#F4FBF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF5EF',
+        'light-surface-container': '#E9F0E9',
+        'light-surface-container-high': '#E3EAE3',
+        'light-surface-container-highest': '#DDE4DE',
+        'light-on-surface': '#161D19',
+        'light-surface-variant': '#DCE5DF',
+        'light-on-surface-variant': '#404945',
+        'light-outline': '#707974',
+        'light-outline-variant': '#C0C9C3',
+        'light-inverse-surface': '#2B322E',
+        'light-inverse-on-surface': '#ECF2EC',
+        'light-inverse-primary': '#9ED1BD',
+        'light-success': '#006D30',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#95F8A7',
+        'light-on-success-container': '#00210A',
+        'light-warning': '#9B4500',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDBCA',
+        'light-on-warning-container': '#331200',
+        'dark-primary': '#9ED1BD',
+        'dark-on-primary': '#00382A',
+        'dark-primary-container': '#1B4D3E',
+        'dark-on-primary-container': '#8ABDA9',
+        'dark-secondary': '#FFB595',
+        'dark-on-secondary': '#571E00',
+        'dark-secondary-container': '#873401',
+        'dark-on-secondary-container': '#FFAB85',
+        'dark-tertiary': '#FAB6AC',
+        'dark-on-tertiary': '#4E241E',
+        'dark-tertiary-container': '#673831',
+        'dark-on-tertiary-container': '#E4A399',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1511',
+        'dark-on-background': '#DDE4DE',
+        'dark-surface': '#0E1511',
+        'dark-surface-dim': '#0E1511',
+        'dark-surface-bright': '#343B36',
+        'dark-surface-container-lowest': '#09100C',
+        'dark-surface-container-low': '#161D19',
+        'dark-surface-container': '#1A211D',
+        'dark-surface-container-high': '#252B27',
+        'dark-surface-container-highest': '#303632',
+        'dark-on-surface': '#DDE4DE',
+        'dark-surface-variant': '#404945',
+        'dark-on-surface-variant': '#C0C9C3',
+        'dark-outline': '#8A938E',
+        'dark-outline-variant': '#404945',
+        'dark-inverse-surface': '#DDE4DE',
+        'dark-inverse-on-surface': '#2B322E',
+        'dark-inverse-primary': '#376757',
+        'dark-success': '#79DB8D',
+        'dark-on-success': '#003916',
+        'dark-success-container': '#005323',
+        'dark-on-success-container': '#95F8A7',
+        'dark-warning': '#FFB68E',
+        'dark-on-warning': '#532200',
+        'dark-warning-container': '#763300',
+        'dark-on-warning-container': '#FFDBCA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Shared App Shell Header -->
+    <header class="w-full border-b border-light-outline-variant bg-light-surface-container-lowest sticky top-0 z-20">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <a href="screen2.html" aria-label="Back to student information" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">apartment</span>
+            </span>
+            <span class="font-headline text-title-lg text-light-on-surface">UniNest</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-success-container text-light-on-success-container">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">All dorms are 100% free</span>
+          </div>
+          <a href="screen3_female.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">swap_horiz</span>
+            <span>Switch to Female</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1200px] w-full mx-auto px-gutter-md md:px-page-margin py-8 flex flex-col gap-8">
+      <!-- Page Title & Filter Bar -->
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Step 3 of 4 · Male Housing</span>
+          <h1 class="font-headline text-headline-lg text-light-on-surface">Dorms for Male</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+            University-funded dormitories for male students. Select a dorm to inspect room details and register if beds are open.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+            All dorms (3)
+          </button>
+          <button type="button" data-filter="available" class="filter-btn px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            Available only (2)
+          </button>
+          <button type="button" id="toggle-add-dorm" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+            <span>Add dorm</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Inline Add Dorm Panel (for Admin) -->
+      <section id="add-dorm-panel" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex-col gap-4">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="font-headline text-title-lg text-light-on-surface">Add a new Male Dorm (Free Housing)</h2>
+          <button type="button" id="close-add-dorm" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Cancel</button>
+        </div>
+        <form id="add-dorm-form" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <input id="new-dorm-name" type="text" required placeholder="Dorm name (e.g., Maple Hall)" class="px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          <input id="new-dorm-loc" type="text" required placeholder="Location (e.g., West Quad)" class="px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          <input id="new-dorm-rooms" type="number" min="0" value="8" required placeholder="Available rooms" class="px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          <input id="new-dorm-admin" type="text" required placeholder="Admin name" class="px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          <input id="new-dorm-phone" type="tel" required placeholder="Admin phone" class="px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          <label class="flex flex-col gap-1.5 md:col-span-2">
+            <span class="font-label text-label-md text-light-on-surface">Dorm photo</span>
+            <input id="new-dorm-photo" type="file" accept="image/*" class="px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md file:mr-3 file:px-3 file:py-1.5 file:rounded-sm file:border-0 file:bg-light-primary file:text-light-on-primary file:font-label file:text-label-md">
+          </label>
+          <button type="submit" class="px-4 py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">Save dorm</button>
+        </form>
+      </section>
+
+      <!-- Dorms Grid (3rd Screen Male from sketch) -->
+      <section id="dorm-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+        <!-- Dorm 1: Oakridge North Hall (Available) -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-status="available" class="dorm-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+          <div class="flex flex-col">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwguJ2TiXKtCD0R9BgHmldD9oC02VKMs9R1WPOdTwaF8MkfYSEZ_99OIMRo7nNYDEGvRrugXN94zBucvToKnOn3gbJZf2BoBjHx-68SSa5FOGjvb2R2Yi5GURgBvFJesBDh3ZApphkOgUJx-hwj9HwHdbxafI2LSyZSn5BitBdnpJAMbMSmJm4SQwea3Nlmf-aJrTkD0YQEzP5hro5vNpGSc-q7J_2ng0WJOE7LexiukpuESM_g9Zk" alt="Oakridge North Hall brick building" class="w-full h-48 object-cover">
+              <div class="absolute top-3 left-3">
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="label-md">Available · 7 rooms</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="p-6 flex flex-col gap-3">
+              <header class="flex flex-col gap-1">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Oakridge North Hall</h2>
+                <div class="flex items-center gap-1.5 text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">North Campus Quad · 4 min walk to Library</span>
+                </div>
+              </header>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Quiet study floors, shared kitchens on every level, high-speed campus Wi-Fi, and 24/7 keycard access.
+              </p>
+            </div>
+          </div>
+
+          <footer class="px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-success">Free · $0 / semester</span>
+            <a href="screen4.html?dorm=oakridge" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Select dorm</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Dorm 2: Cedar Court (Almost Full) -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-status="available" class="dorm-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+          <div class="flex flex-col">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDoTTjKrNBhTOUCKKYSpXbeMieSmUucn_cJrDqQ9JtP4SZfMVRr48V6OciNEVaKz6GAkO-ZU-jfHp1WeSetqhxLRPxWSTPQNhONJsCIhGnJOOp00Xdy0_7pqz5Js-ChL40eFAHu2Sqsuf5cC3qXgR_pwmFKgHz0tuz7XNiNeBOVxa3udT71sax--8HVlsmCG-RvG5_RpZObTEkVVHid-TSp3louqTAvoo5ljy3WP0hmdeUP1Q" alt="Cedar Court timber and stone dormitory" class="w-full h-48 object-cover">
+              <div class="absolute top-3 left-3">
+                <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-warning-container text-light-on-warning-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="label-md">Available · 2 rooms</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="p-6 flex flex-col gap-3">
+              <header class="flex flex-col gap-1">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Cedar Court</h2>
+                <div class="flex items-center gap-1.5 text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">East Lawn · 6 min walk to Engineering</span>
+                </div>
+              </header>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Bright double rooms with ergonomic desks, covered bike storage, and a sunlit courtyard commons.
+              </p>
+            </div>
+          </div>
+
+          <footer class="px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-success">Free · $0 / semester</span>
+            <a href="screen4.html?dorm=cedar" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Select dorm</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Dorm 3: Pinecrest Annex (Full Capacity) -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-status="full" class="dorm-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+          <div class="flex flex-col">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwXWj4OnG6CoYrFU_ULtDF7EtoaCbLch5Y98BLbfXxIExjedPuKghXwZISR_bkOIyf9Q0dPKHZnV8mk5EEgaSTOPsOPQCJrgdlfEKQ6_N__y87-dt0wJtlwvfvPOyuwgVI1j6qk2EdFqJYrK-nM0gkxzCMJcmo2BlMWwnoD4ma_q_dCTLuRCiwJqMMCAf3Zpo3tpPNreHH2hBnAfhP8LPAwQWcykIe3dnSveu6hIG3UoBDRgdfv0kriEyu" alt="Pinecrest Annex courtyard" class="w-full h-48 object-cover">
+              <div class="absolute top-3 left-3">
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">block</span>
+                  <span data-design-text-token="label-md">Not available · Full</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="p-6 flex flex-col gap-3">
+              <header class="flex flex-col gap-1">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Pinecrest Annex</h2>
+                <div class="flex items-center gap-1.5 text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">South Gate · 3 min walk to Student Union</span>
+                </div>
+              </header>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Central male residence near dining halls and athletic center. All 45 rooms are currently assigned for Fall 2026.
+              </p>
+            </div>
+          </div>
+
+          <footer class="px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Free · Full</span>
+            <div class="flex items-center gap-2">
+              <button type="button" class="remove-dorm-btn px-3 py-2 rounded-md bg-light-error-container text-light-on-error-container font-label text-label-md hover:opacity-90" aria-label="Remove dorm">Remove</button>
+              <a href="screen4.html?dorm=pinecrest" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Details</span>
+              </a>
+            </div>
+          </footer>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script data-stitch-original-script="6de476c2e0763572===../../images/dorm_oakridge.jpg">
+    (function () {
+      var btns = document.querySelectorAll('.filter-btn');
+      var listEl = document.getElementById('dorm-list');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          btns.forEach(function (b) {
+            b.className = 'filter-btn px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change';
+          });
+          btn.className = 'filter-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change';
+          document.querySelectorAll('.dorm-card').forEach(function (card) {
+            if (filter === 'all' || card.getAttribute('data-status') === 'available') {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      var panel = document.getElementById('add-dorm-panel');
+      document.getElementById('toggle-add-dorm').addEventListener('click', function () {
+        panel.classList.toggle('hidden');
+        panel.classList.toggle('flex');
+      });
+      document.getElementById('close-add-dorm').addEventListener('click', function () {
+        panel.classList.add('hidden');
+        panel.classList.remove('flex');
+      });
+
+      listEl.addEventListener('click', function (e) {
+        var rem = e.target.closest('.remove-dorm-btn');
+        if (rem) {
+          var card = rem.closest('.dorm-card');
+          if (card) card.remove();
+        }
+      });
+
+      var PLACEHOLDER_SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect width="400" height="300" fill="#DCE5DF"/><text x="200" y="150" font-family="sans-serif" font-size="20" fill="#707974" text-anchor="middle" dominant-baseline="middle">No photo added</text></svg>';
+      var PLACEHOLDER_IMG = 'data:image/svg+xml;base64,' + btoa(PLACEHOLDER_SVG);
+
+      document.getElementById('add-dorm-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var form = e.target;
+        var name = document.getElementById('new-dorm-name').value.trim();
+        var loc = document.getElementById('new-dorm-loc').value.trim();
+        var rooms = Number(document.getElementById('new-dorm-rooms').value) || 0;
+        var admin = document.getElementById('new-dorm-admin').value.trim() || 'Campus Admin';
+        var phone = document.getElementById('new-dorm-phone').value.trim() || '(555) 400-1000';
+        var photoFile = document.getElementById('new-dorm-photo').files[0];
+        if (!name || !loc) return;
+
+        function addCard(photoSrc) {
+          var isAvail = rooms > 0;
+          var badgeHtml = isAvail
+            ? '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-md"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span><span>Available · ' + rooms + ' rooms</span></span>'
+            : '<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">block</span><span>Not available · Full</span></span>';
+          var article = document.createElement('article');
+          article.setAttribute('data-status', isAvail ? 'available' : 'full');
+          article.className = 'dorm-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col justify-between';
+          article.innerHTML =
+            '<div class="flex flex-col">' +
+              '<div class="relative"><img src="' + photoSrc + '" alt="' + name + '" class="w-full h-48 object-cover"><div class="absolute top-3 left-3">' + badgeHtml + '</div></div>' +
+              '<div class="p-6 flex flex-col gap-3">' +
+                '<header class="flex flex-col gap-1"><h2 class="font-headline text-title-lg text-light-on-surface">' + name + '</h2><div class="flex items-center gap-1.5 text-light-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">location_on</span><span class="font-body text-body-md">' + loc + '</span></div></header>' +
+                '<p class="font-body text-body-md text-light-on-surface-variant">University-funded free male dormitory. Admin: ' + admin + ' (' + phone + ').</p>' +
+              '</div>' +
+            '</div>' +
+            '<footer class="px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-3">' +
+              '<span class="font-label text-label-md text-light-success">Free · $0 / semester</span>' +
+              '<div class="flex items-center gap-2"><button type="button" class="remove-dorm-btn px-3 py-2 rounded-md bg-light-error-container text-light-on-error-container font-label text-label-md hover:opacity-90">Remove</button><a href="screen4.html?dorm=oakridge" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Select dorm</a></div>' +
+            '</footer>';
+          listEl.prepend(article);
+          form.reset();
+          panel.classList.add('hidden');
+          panel.classList.remove('flex');
+        }
+
+        if (photoFile) {
+          var reader = new FileReader();
+          reader.onload = function (ev) { addCard(ev.target.result); };
+          reader.readAsDataURL(photoFile);
+        } else {
+          addCard(PLACEHOLDER_IMG);
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
